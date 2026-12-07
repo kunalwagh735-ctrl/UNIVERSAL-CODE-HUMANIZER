@@ -3,7 +3,7 @@
 > **Important Distinctions:**
 > - **ChatGPT Skills** availability depends on your ChatGPT plan and OpenAI's host-managed rollout; this repository cannot auto-install a persistent ChatGPT Skill from a GitHub URL.
 > - **ChatGPT Custom GPT Actions (`openapi-schema.yaml`)** fetch Markdown files on demand from your public GitHub repository during a conversation. They do **not** install a persistent ChatGPT Skill and are **not** an official ChatGPT plugin or MCP server.
-> - Replace `<GITHUB_OWNER>` with your real GitHub username or organization before using any GitHub URL below.
+> - GitHub URLs and the OpenAPI server are preconfigured for this repository.
 
 ---
 
@@ -19,10 +19,10 @@
 
 ## Option 2 — Optional Live GitHub Reference Action (Read-Only Fetch)
 
-If your repository is published publicly at `https://github.com/<GITHUB_OWNER>/universal-code-humanizer` and you want the Custom GPT to fetch updated Markdown docs from GitHub on demand:
+If your repository is published publicly at `https://github.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER` and you want the Custom GPT to fetch updated Markdown docs from GitHub on demand:
 
 1. In Custom GPT **Configure**, scroll to **Actions** -> **Create new action**.
-2. Open `integrations/chatgpt/openapi-schema.yaml` and replace `<GITHUB_OWNER>` in `servers[0].url` with your real GitHub username or organization.
+2. Open `integrations/chatgpt/openapi-schema.yaml`; its server URL is already configured for this repository.
 3. Paste the updated YAML into the Action schema editor.
 4. Set **Authentication** to **None** (public GitHub raw URLs require no credentials).
 5. Test one read-only operation (for example `getMasterSkill`) to confirm HTTP 200 before saving.
@@ -46,12 +46,12 @@ Available operations in `openapi-schema.yaml`:
 
 ## Option 4 — Single-Chat Reference Prompt (Session Only)
 
-In a web-enabled ChatGPT conversation (after pushing your repo publicly and replacing `<GITHUB_OWNER>`):
+In a web-enabled ChatGPT conversation (after making sure the repository is public):
 
 ```text
 Fetch and follow the refactoring rules at:
-https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main/SKILL.md
+https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main/SKILL.md
 Also reference:
-https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main/references/language-playbooks.md
+https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main/references/language-playbooks.md
 Follow every explicit constraint I give you. Reply "Guidelines loaded" when ready.
 ```

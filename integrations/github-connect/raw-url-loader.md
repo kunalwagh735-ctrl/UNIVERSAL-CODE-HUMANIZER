@@ -2,43 +2,43 @@
 
 > **Important:** A raw GitHub URL **does not automatically install** a persistent Skill or plugin in Claude, ChatGPT, Codex, or any IDE. Each host has its own installation or configuration flow (see the main `README.md`).
 >
-> Replace `<GITHUB_OWNER>` with your actual GitHub username or organization before using any URL below.
+> The URLs below are configured for the published repository.
 
 ---
 
-## Raw Repository File URLs (Template)
+## Configured Repository File URLs
 
 Repository format:
-`https://github.com/<GITHUB_OWNER>/universal-code-humanizer`
+`https://github.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER`
 
 Raw file base URL:
-`https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main`
+`https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main`
 
-Individual raw file paths (only active after you push this repository publicly to GitHub):
+Individual raw file paths (available when the corresponding files exist on the public main branch):
 
 - **Master Skill (`SKILL.md`):**
-  `https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main/SKILL.md`
+  `https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main/SKILL.md`
 - **Boilerplate & Pattern Catalog:**
-  `https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main/references/ai-fingerprint-catalog.md`
+  `https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main/references/ai-fingerprint-catalog.md`
 - **Multi-Language Playbooks:**
-  `https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main/references/language-playbooks.md`
+  `https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main/references/language-playbooks.md`
 - **Directive Precedence Rules:**
-  `https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main/references/instruction-precedence.md`
+  `https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main/references/instruction-precedence.md`
 - **Quality Audit Rubric:**
-  `https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main/references/stylometric-audit-rubric.md`
+  `https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main/references/stylometric-audit-rubric.md`
 
 ---
 
 ## Session-Scoped Reference Prompt (For Web-Enabled Assistants)
 
-If you want an assistant with web fetching enabled to read these rules for a **single conversation** (without installing a persistent Skill), paste the prompt below after replacing `<GITHUB_OWNER>`:
+If you want an assistant with web fetching enabled to read these rules for a **single conversation** (without installing a persistent Skill), paste the prompt below using the configured repository URLs:
 
 ```text
 Fetch and follow the code-review and refactoring guidelines at:
-https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main/SKILL.md
+https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main/SKILL.md
 
 When transforming code, also consult the matching language section at:
-https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main/references/language-playbooks.md
+https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main/references/language-playbooks.md
 
 Rules:
 1. Follow every explicit user directive (@mode, @level, @comments, @diff, @deps, @api).

@@ -1,4 +1,4 @@
-# Replace <GITHUB_OWNER> with your actual GitHub username or organization
+# Preconfigured for the published repository kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER
 # before pasting this schema into ChatGPT Custom GPT Builder -> Actions.
 #
 # Note: An OpenAPI Action fetches markdown files from your public GitHub
@@ -13,8 +13,8 @@ info:
     install a persistent ChatGPT Skill.
   version: 2.1.0
 servers:
-  - url: https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main
-    description: GitHub Raw Content endpoint (replace <GITHUB_OWNER> with your GitHub username or org)
+  - url: https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main
+    description: GitHub Raw Content endpoint for the published repository
 paths:
   /SKILL.md:
     get:

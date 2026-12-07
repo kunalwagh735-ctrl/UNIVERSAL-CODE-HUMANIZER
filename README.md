@@ -2,7 +2,7 @@
 
 A portable, language-agnostic **Agent Skill** and reference kit for reviewing, refactoring, and simplifying source code in any programming language. It removes redundant boilerplate, duplication, generic placeholder naming, and unnecessary abstractions while preserving observable behavior and following established repository conventions.
 
-> **Repository Placeholder Notice:** Replace `<GITHUB_OWNER>` in all example URLs and commands below with your actual GitHub username or organization after publishing this repository. No live GitHub repository URL is assumed.
+> **Published Repository:** https://github.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER. Example GitHub URLs are configured for this repository.
 
 ---
 
@@ -88,8 +88,8 @@ This repository is a **portable Agent Skill and configuration kit**—it is **no
 
 1. **Download or clone** the repository (or extract `universal-code-humanizer-v2.1.0.zip`):
    ```bash
-   git clone https://github.com/<GITHUB_OWNER>/universal-code-humanizer.git
-   cd universal-code-humanizer
+   git clone https://github.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER.git
+   cd UNIVERSAL-CODE-HUMANIZER
    ```
 2. **Inspect the installer** before executing it:
    - macOS / Linux / WSL: `less integrations/github-connect/install.sh`
@@ -142,7 +142,7 @@ Upload `universal-code-humanizer-v2.1.0.zip` directly via **Claude.ai → Settin
 
 ### ChatGPT Custom GPT & Projects
 
-Follow [`integrations/chatgpt/project-instructions.md`](integrations/chatgpt/project-instructions.md). Remember to replace `<GITHUB_OWNER>` in [`integrations/chatgpt/openapi-schema.yaml`](integrations/chatgpt/openapi-schema.yaml) if you enable the optional read-only GitHub Action.
+Follow [`integrations/chatgpt/project-instructions.md`](integrations/chatgpt/project-instructions.md). The optional read-only GitHub Action schema is preconfigured for this public repository.
 
 ### Optional Remote Download Mode (Security Caution)
 
@@ -150,15 +150,15 @@ Both installers support fetching files directly from a public GitHub repository 
 
 ```bash
 # First download and inspect install.sh; never pipe uninspected remote scripts directly to bash
-bash install.sh --source remote --owner <GITHUB_OWNER> --repo universal-code-humanizer --branch main --target codex-global
+bash install.sh --source remote --owner kunalwagh735-ctrl --repo UNIVERSAL-CODE-HUMANIZER --branch main --target codex-global
 ```
 
 ```powershell
 # First download and inspect install.ps1; never pipe uninspected remote scripts to iex
-.\install.ps1 -Source remote -Owner <GITHUB_OWNER> -Repo universal-code-humanizer -Branch main -Target codex-global
+.\install.ps1 -Source remote -Owner kunalwagh735-ctrl -Repo UNIVERSAL-CODE-HUMANIZER -Branch main -Target codex-global
 ```
 
-You can also configure `UCH_GITHUB_OWNER`, `UCH_GITHUB_REPO`, and `UCH_GITHUB_BRANCH` environment variables. Remote mode refuses to run if `<GITHUB_OWNER>` is left as a placeholder.
+You can also configure `UCH_GITHUB_OWNER`, `UCH_GITHUB_REPO`, and `UCH_GITHUB_BRANCH` environment variables. Remote mode requires a valid GitHub owner and repository. Replace these values only when using a different repository.
 
 ---
 
@@ -208,7 +208,7 @@ node scripts/audit-slop.mjs ./src --fail-on-findings
 - **Not an AI detector or detector-evasion tool:** Neither the skill nor `scripts/audit-slop.mjs` can reliably determine human vs. AI authorship or guarantee third-party detector scores.
 - **Heuristic static scanner:** `scripts/audit-slop.mjs` uses regex patterns for common boilerplate smells; it does not parse full ASTs and may miss structural issues or require human review for edge cases.
 - **Per-host setup required:** A single GitHub link does not automatically install persistent skills across every AI platform.
-- **OpenAPI Action scope:** ChatGPT Custom GPT Actions read public raw files per conversation and require your repository to be public with `<GITHUB_OWNER>` configured.
+- **OpenAPI Action scope:** ChatGPT Custom GPT Actions read public raw files on demand and require this repository to be public.
 
 ---
 

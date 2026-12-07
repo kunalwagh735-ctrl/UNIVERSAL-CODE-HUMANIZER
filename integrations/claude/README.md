@@ -36,8 +36,8 @@ Steps:
 
 1. Clone or extract the repository locally:
    ```bash
-   git clone https://github.com/<GITHUB_OWNER>/universal-code-humanizer.git
-   cd universal-code-humanizer
+   git clone https://github.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER.git
+   cd UNIVERSAL-CODE-HUMANIZER
    ```
 2. Inspect `integrations/github-connect/install.sh` (or `install.ps1` on Windows).
 3. Run the local installer:
@@ -59,7 +59,7 @@ Steps:
    ```
 
 > **Note on remote installs:** If you want the installer to fetch files from GitHub instead of a local clone, download and inspect `install.sh` first, then run:
-> `bash install.sh --source remote --owner <GITHUB_OWNER> --target claude-global`
+> `bash install.sh --source remote --owner kunalwagh735-ctrl --target claude-global`
 > Avoid piping uninspected remote scripts directly into `bash` or `Invoke-Expression`.
 
 ---
