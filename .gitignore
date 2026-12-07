@@ -25,5 +25,5 @@ coverage/
 credentials.json
 secrets/
 
-# Local editor and agent settings
-.claude/settings.local.json
+# Local Claude Code files and settings
+.claude/

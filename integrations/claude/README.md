@@ -58,8 +58,8 @@ Steps:
    ls -la ~/.claude/skills/universal-code-humanizer
    ```
 
-> **Note on remote installs:** If you want the installer to fetch files from GitHub instead of a local clone, download and inspect `install.sh` first, then run:
-> `bash install.sh --source remote --owner kunalwagh735-ctrl --target claude-global`
+> **Note on remote installs:** From the repository root, inspect the installer first, then run:
+> `bash integrations/github-connect/install.sh --source remote --owner kunalwagh735-ctrl --repo UNIVERSAL-CODE-HUMANIZER --branch main --target claude-global`
 > Avoid piping uninspected remote scripts directly into `bash` or `Invoke-Expression`.
 
 ---

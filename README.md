@@ -149,13 +149,13 @@ Follow [`integrations/chatgpt/project-instructions.md`](integrations/chatgpt/pro
 Both installers support fetching files directly from a public GitHub repository using `--source remote` / `-Source remote` once you explicitly supply your GitHub username:
 
 ```bash
-# First download and inspect install.sh; never pipe uninspected remote scripts directly to bash
-bash install.sh --source remote --owner kunalwagh735-ctrl --repo UNIVERSAL-CODE-HUMANIZER --branch main --target codex-global
+# From the repository root, inspect the installer first; never pipe uninspected remote scripts directly to bash
+bash integrations/github-connect/install.sh --source remote --owner kunalwagh735-ctrl --repo UNIVERSAL-CODE-HUMANIZER --branch main --target codex-global
 ```
 
 ```powershell
-# First download and inspect install.ps1; never pipe uninspected remote scripts to iex
-.\install.ps1 -Source remote -Owner kunalwagh735-ctrl -Repo UNIVERSAL-CODE-HUMANIZER -Branch main -Target codex-global
+# From the repository root, inspect the installer first; never pipe uninspected remote scripts directly to iex
+.\integrations\github-connect\install.ps1 -Source remote -Owner kunalwagh735-ctrl -Repo UNIVERSAL-CODE-HUMANIZER -Branch main -Target codex-global
 ```
 
 You can also configure `UCH_GITHUB_OWNER`, `UCH_GITHUB_REPO`, and `UCH_GITHUB_BRANCH` environment variables. Remote mode requires a valid GitHub owner and repository. Replace these values only when using a different repository.
