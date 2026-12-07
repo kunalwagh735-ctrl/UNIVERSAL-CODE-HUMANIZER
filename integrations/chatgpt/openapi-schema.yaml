@@ -1,0 +1,73 @@
+# Replace <GITHUB_OWNER> with your actual GitHub username or organization
+# before pasting this schema into ChatGPT Custom GPT Builder -> Actions.
+#
+# Note: An OpenAPI Action fetches markdown files from your public GitHub
+# repository on demand during a Custom GPT conversation. It does NOT install
+# a persistent ChatGPT Skill.
+openapi: 3.1.0
+info:
+  title: Universal Code Humanizer GitHub Reference Reader
+  description: >-
+    Read-only OpenAPI Action that fetches SKILL.md and reference guides from a
+    public GitHub repository on demand for a ChatGPT Custom GPT. Does not
+    install a persistent ChatGPT Skill.
+  version: 2.1.0
+servers:
+  - url: https://raw.githubusercontent.com/<GITHUB_OWNER>/universal-code-humanizer/main
+    description: GitHub Raw Content endpoint (replace <GITHUB_OWNER> with your GitHub username or org)
+paths:
+  /SKILL.md:
+    get:
+      operationId: getMasterSkill
+      summary: Fetch SKILL.md master instructions
+      responses:
+        "200":
+          description: Plain-text Markdown contents of SKILL.md
+          content:
+            text/plain:
+              schema:
+                type: string
+  /references/ai-fingerprint-catalog.md:
+    get:
+      operationId: getFingerprintCatalog
+      summary: Fetch the 42-pattern boilerplate and code-smell catalog
+      responses:
+        "200":
+          description: Plain-text Markdown contents of references/ai-fingerprint-catalog.md
+          content:
+            text/plain:
+              schema:
+                type: string
+  /references/language-playbooks.md:
+    get:
+      operationId: getLanguagePlaybooks
+      summary: Fetch native idiomatic refactoring playbooks for 20 languages
+      responses:
+        "200":
+          description: Plain-text Markdown contents of references/language-playbooks.md
+          content:
+            text/plain:
+              schema:
+                type: string
+  /references/instruction-precedence.md:
+    get:
+      operationId: getInstructionPrecedence
+      summary: Fetch user directive precedence and seniority calibration rules
+      responses:
+        "200":
+          description: Plain-text Markdown contents of references/instruction-precedence.md
+          content:
+            text/plain:
+              schema:
+                type: string
+  /references/stylometric-audit-rubric.md:
+    get:
+      operationId: getAuditRubric
+      summary: Fetch the 10-dimension code quality audit rubric
+      responses:
+        "200":
+          description: Plain-text Markdown contents of references/stylometric-audit-rubric.md
+          content:
+            text/plain:
+              schema:
+                type: string

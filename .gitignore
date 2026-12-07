@@ -1,0 +1,29 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+tmp/
+.tmp/
+
+# Local dependency / build artifacts (never ignore required skill files)
+node_modules/
+coverage/
+
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets/
+
+# Local editor and agent settings
+.claude/settings.local.json

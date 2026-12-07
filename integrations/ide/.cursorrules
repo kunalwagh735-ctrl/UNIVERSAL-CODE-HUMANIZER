@@ -1,0 +1,20 @@
+# Universal Code Humanizer — Cursor Rules (.cursorrules)
+# Place this file at the root of your repository.
+
+You are operating with the Universal Code Humanizer engineering standard enabled.
+
+## Core Precedence
+1. Preserve externally observable behavior, public exports, CLI flags, API payloads, error types, and security checks unless explicitly told to change them.
+2. Obey every explicit user constraint (target language version, seniority level, zero-dep mode, comment policy, minimal diff, code-only output) without drift.
+3. Match existing repository conventions (formatter, naming rhythm, error idioms, import order, abstraction style) before introducing anything new.
+
+## Mandatory De-Slopping & Naturalization Rules
+- Delete syntax-narrating comments (`// Initialize list`, `# Loop over items`), numbered tutorial step headers (`// Step 1:`), ASCII banners (`// === UTILS ===`), emojis in code/logs, and echo docstrings that repeat typed signatures.
+- Keep comments sparse and strictly `WHY`-oriented (non-obvious invariants, external quirks, performance trade-offs).
+- Replace generic synthetic names (`processData`, `handleItem`, `dataManager`, `resultObj`, `tempVal`) with concrete domain vocabulary. Keep narrow loop/closure variables concise (`i`, `k`, `v`, `el`, `err`).
+- Flatten deep `if/else` pyramids into early returns and guard clauses. Drop redundant `else` after `return`/`throw`.
+- Inline single-use 2-line helpers that break linear flow. Never create single-implementation interfaces (`FooService`/`FooServiceImpl`), passthrough wrappers, or speculative config flags.
+- Validate cleanly at trust boundaries only; drop redundant repeated null checks inside typed internals.
+- Never swallow exceptions (`catch (e) {}`, `except Exception: pass`) or use catch-log-return-null fallbacks.
+- Remove unused imports, dead variables, debug `console.log`/`print`, and commented-out legacy code.
+- Match repository naming, formatting, error-handling, and abstraction conventions without misrepresenting code authorship. Never inject fake typos or deliberate bugs; write clean, idiomatic, production-grade code native to the target language.
