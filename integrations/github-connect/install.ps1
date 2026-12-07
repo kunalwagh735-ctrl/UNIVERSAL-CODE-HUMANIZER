@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  Universal Code Humanizer v2.1.0 — Cross-Platform Installer (Windows PowerShell)
+  Universal Code Humanizer v2.1.1 — Cross-Platform Installer (Windows PowerShell)
 
 .DESCRIPTION
   Safely installs Universal Code Humanizer skill files for Claude Code, OpenAI Codex,
@@ -39,7 +39,7 @@ $ErrorActionPreference = "Stop"
 
 if ($Help) {
   Write-Host @"
-Universal Code Humanizer v2.1.0 Installer (PowerShell)
+Universal Code Humanizer v2.1.1 Installer (PowerShell)
 
 Usage:
   .\integrations\github-connect\install.ps1 [options]
@@ -187,7 +187,7 @@ function Install-SkillBundle {
     Copy-Item -LiteralPath $Src -Destination $Dst -Force
   }
 
-  Write-Host "Installed Universal Code Humanizer v2.1.0 ($Source) to: $Destination"
+  Write-Host "Installed Universal Code Humanizer v2.1.1 ($Source) to: $Destination"
   Write-Host "Verified $($RequiredSkillFiles.Count) required skill files."
 }
 

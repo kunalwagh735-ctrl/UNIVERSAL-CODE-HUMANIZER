@@ -1,4 +1,4 @@
-# CLAUDE.md — Universal Code Humanizer v2.1.0 Drop-In Rules
+# CLAUDE.md — Universal Code Humanizer v2.1.1 Drop-In Rules
 
 When reviewing, refactoring, or authoring code in this repository, follow these engineering guidelines:
 

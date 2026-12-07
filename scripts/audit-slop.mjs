@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Universal Code Humanizer v2.1.0 — Zero-Dependency Static Code-Smell Scanner
+ * Universal Code Humanizer v2.1.1 — Zero-Dependency Static Code-Smell Scanner
  *
  * IMPORTANT:
  *   This is a lightweight regex-based static pattern scanner for common code
@@ -92,7 +92,7 @@ const RULES = [
 ];
 
 function printHelp() {
-  console.log(`Universal Code Humanizer v2.1.0 — Static Pattern Scanner
+  console.log(`Universal Code Humanizer v2.1.1 — Static Pattern Scanner
 
 Note: Scans source files for common boilerplate/code-smell patterns only.
       It is NOT an AI detector and does NOT modify files.
@@ -257,7 +257,7 @@ function main() {
       JSON.stringify(
         {
           scanner: "universal-code-humanizer-static-pattern-scanner",
-          version: "2.1.0",
+          version: "2.1.1",
           disclaimer:
             "Heuristic boilerplate/code-smell scanner only; cannot determine human vs AI authorship.",
           filesScanned: reports.length,
@@ -271,7 +271,7 @@ function main() {
     );
   } else {
     console.log(
-      `Static Pattern Scan (v2.1.0) — ${reports.length} file(s) scanned, ${totalFindings} finding(s)`
+      `Static Pattern Scan (v2.1.1) — ${reports.length} file(s) scanned, ${totalFindings} finding(s)`
     );
     console.log(
       "Note: Reports common boilerplate/code-smell heuristics only; not an AI-authorship detector.\n"

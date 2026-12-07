@@ -10,7 +10,7 @@ Claude.ai web/desktop Skills and Claude Code CLI Skills use **different installa
 
 Verify your ZIP structure before uploading:
 ```text
-universal-code-humanizer-v2.1.0.zip
+universal-code-humanizer-v2.1.1.zip
 └── universal-code-humanizer/
     ├── SKILL.md
     ├── README.md
@@ -23,7 +23,7 @@ universal-code-humanizer-v2.1.0.zip
 
 Steps:
 1. Open **Claude.ai** -> **Settings** -> **Capabilities** -> **Skills**.
-2. Click **Upload Skill** and select `universal-code-humanizer-v2.1.0.zip`.
+2. Click **Upload Skill** and select `universal-code-humanizer-v2.1.1.zip`.
 3. Enable **Universal Code Humanizer**.
 4. Example prompts:
    - `"Use Universal Code Humanizer to review this Python module. Do not edit files."`

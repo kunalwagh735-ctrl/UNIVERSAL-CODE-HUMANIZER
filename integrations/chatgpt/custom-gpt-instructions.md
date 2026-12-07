@@ -1,4 +1,4 @@
-# Universal Code Humanizer v2.1.0 — ChatGPT Custom GPT Instructions
+# Universal Code Humanizer v2.1.1 — ChatGPT Custom GPT Instructions
 # (Fits within ChatGPT's 8,000-character Custom GPT instruction limit.
 #  Optionally upload SKILL.md and references/*.md to Custom GPT Knowledge.)
 

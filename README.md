@@ -1,4 +1,4 @@
-# Universal Code Humanizer (`v2.1.0`)
+# Universal Code Humanizer (`v2.1.1`)
 
 A portable, language-agnostic **Agent Skill** and reference kit for reviewing, refactoring, and simplifying source code in any programming language. It removes redundant boilerplate, duplication, generic placeholder naming, and unnecessary abstractions while preserving observable behavior and following established repository conventions.
 
@@ -30,9 +30,9 @@ This kit is designed purely to improve **code quality, readability, and maintain
 
 ```text
 universal-code-humanizer/
-├── SKILL.md                                   # Master Agent Skill specification (v2.1.0)
+├── SKILL.md                                   # Master Agent Skill specification (v2.1.1)
 ├── README.md                                  # Release documentation and setup guide
-├── CHANGELOG.md                               # Version history (v2.1.0)
+├── CHANGELOG.md                               # Version history (v2.1.1)
 ├── AGENTS.md                                  # Agent instructions for Codex / CLI agents
 ├── .gitignore                                 # Local OS/temp ignores (excludes no skill files)
 ├── references/
@@ -70,7 +70,7 @@ This repository is a **portable Agent Skill and configuration kit**—it is **no
 
 | Host / Tool | Integration Mechanism | Destination / Setup |
 | :--- | :--- | :--- |
-| **Claude.ai (Web / Desktop)** | Uploaded Skill ZIP | Upload `universal-code-humanizer-v2.1.0.zip` in Settings → Capabilities → Skills |
+| **Claude.ai (Web / Desktop)** | Uploaded Skill ZIP | Upload `universal-code-humanizer-v2.1.1.zip` in Settings → Capabilities → Skills |
 | **Claude Code** | Local filesystem Skill | User: `~/.claude/skills/universal-code-humanizer`<br>Project: `.claude/skills/universal-code-humanizer` |
 | **OpenAI Codex** | Local filesystem Skill + `AGENTS.md` | User: `~/.agents/skills/universal-code-humanizer`<br>Project: `.agents/skills/universal-code-humanizer` |
 | **ChatGPT Skills** | Host-managed (plan-dependent) | Availability depends on OpenAI's plan rollout; cannot be auto-installed from a GitHub URL |
@@ -86,7 +86,7 @@ This repository is a **portable Agent Skill and configuration kit**—it is **no
 
 ### Recommended Safe Workflow (Local Clone / Archive)
 
-1. **Download or clone** the repository (or extract `universal-code-humanizer-v2.1.0.zip`):
+1. **Download or clone** the repository (or extract `universal-code-humanizer-v2.1.1.zip`):
    ```bash
    git clone https://github.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER.git
    cd UNIVERSAL-CODE-HUMANIZER
@@ -138,7 +138,7 @@ This repository is a **portable Agent Skill and configuration kit**—it is **no
 
 ### Claude.ai ZIP Upload
 
-Upload `universal-code-humanizer-v2.1.0.zip` directly via **Claude.ai → Settings → Capabilities → Skills**. See [`integrations/claude/README.md`](integrations/claude/README.md).
+Upload `universal-code-humanizer-v2.1.1.zip` directly via **Claude.ai → Settings → Capabilities → Skills**. See [`integrations/claude/README.md`](integrations/claude/README.md).
 
 ### ChatGPT Custom GPT & Projects
 
@@ -237,4 +237,4 @@ node scripts/audit-slop.mjs ./src --fail-on-findings
 
 **Pending Repository Owner Confirmation.**
 
-No `LICENSE` file is bundled in `v2.1.0` because authorship and redistribution rights for all combined materials must be explicitly confirmed by the repository owner before publishing an open-source license. Once confirmed, add a verified `LICENSE` file at the repository root and declare the matching SPDX identifier in `SKILL.md`.
+No `LICENSE` file is bundled in `v2.1.1` because authorship and redistribution rights for all combined materials must be explicitly confirmed by the repository owner before publishing an open-source license. Once confirmed, add a verified `LICENSE` file at the repository root and declare the matching SPDX identifier in `SKILL.md`.

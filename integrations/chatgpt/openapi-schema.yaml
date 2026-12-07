@@ -11,7 +11,7 @@ info:
     Read-only OpenAPI Action that fetches SKILL.md and reference guides from a
     public GitHub repository on demand for a ChatGPT Custom GPT. Does not
     install a persistent ChatGPT Skill.
-  version: 2.1.0
+  version: 2.1.1
 servers:
   - url: https://raw.githubusercontent.com/kunalwagh735-ctrl/UNIVERSAL-CODE-HUMANIZER/main
     description: GitHub Raw Content endpoint for the published repository

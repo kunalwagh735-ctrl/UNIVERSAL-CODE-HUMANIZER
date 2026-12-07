@@ -4,7 +4,7 @@ description: >-
   Review, humanize, and refactor code in any language. Remove unnecessary
   complexity, duplication, and boilerplate while preserving behavior and
   following project conventions.
-version: 2.1.0
+version: 2.1.1
 compatibility: >-
   Agent Skills-compatible hosts (Claude.ai Skills, Claude Code, OpenAI Codex)
   plus manual integration files for ChatGPT Custom GPTs, Cursor, GitHub

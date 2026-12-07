@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Universal Code Humanizer v2.1.0 — Cross-Platform Installer (macOS / Linux / WSL)
+# Universal Code Humanizer v2.1.1 — Cross-Platform Installer (macOS / Linux / WSL)
 #
 # Recommended (safe local workflow):
 #   1. Clone or extract the repository locally.
@@ -33,7 +33,7 @@ REQUIRED_SKILL_FILES=(
 
 usage() {
   cat <<'EOF'
-Universal Code Humanizer v2.1.0 Installer (Bash)
+Universal Code Humanizer v2.1.1 Installer (Bash)
 
 Usage:
   bash integrations/github-connect/install.sh [options]
@@ -237,7 +237,7 @@ install_skill_bundle() {
   done
   chmod +x "${dest_dir}/scripts/audit-slop.mjs"
 
-  echo "Installed Universal Code Humanizer v2.1.0 (${SOURCE_MODE}) to: ${dest_dir}"
+  echo "Installed Universal Code Humanizer v2.1.1 (${SOURCE_MODE}) to: ${dest_dir}"
   echo "Verified ${#REQUIRED_SKILL_FILES[@]} required skill files."
 }
 

@@ -2,6 +2,16 @@
 
 All notable changes to **Universal Code Humanizer** are documented in this file.
 
+## [2.1.1] - 2026-12-07
+
+### Fixed
+- Corrected installer paths in the root and Claude integration documentation.
+- Added explicit guidance to inspect remote installer scripts before executing them.
+- Ignored the local .claude/ directory to prevent personal Claude Code files and settings from entering the repository.
+
+### Release
+- Aligned skill metadata, integration documentation, installers, and scanner version output with 2.1.1.
+
 ## [2.1.0] - 2026-12-07
 
 ### Fixed
